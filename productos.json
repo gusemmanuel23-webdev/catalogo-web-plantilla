@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Kit Candy Bar Premium",
+    "precio": 15000,
+    "imagen": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500",
+    "categoria": "combos"
+  },
+  {
+    "id": 2,
+    "nombre": "Cake Topper Personalizado",
+    "precio": 3500,
+    "imagen": "https://images.unsplash.com/photo-1535254973040-607b474cb8c2?w=500",
+    "categoria": "detalles"
+  },
+  {
+    "id": 3,
+    "nombre": "Cajas Dulceras (Pack x 10)",
+    "precio": 8200,
+    "imagen": "https://images.unsplash.com/photo-1527269534026-c86f4009eace?w=500",
+    "categoria": "packaging"
+  },
+  {
+    "id": 4,
+    "nombre": "Invitaciones Digitales Animadas",
+    "precio": 4500,
+    "imagen": "https://images.unsplash.com/photo-1522673607200-1648832cee98?w=500",
+    "categoria": "digital"
+  }
+]

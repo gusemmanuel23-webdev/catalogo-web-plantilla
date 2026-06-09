@@ -1,0 +1,94 @@
+/* Marca y Logotipo */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-logo {
+  height: 75px; /* Ajusta la altura según necesites */
+  width: auto; /* Mantiene la proporción */
+  object-fit: contain; /* Evita deformaciones */
+  border-radius: var(
+    --radio-borde-sm
+  ); /* Opcional: si el logo es cuadrado/circular */
+}
+
+.brand-text {
+  /*display: flex;
+  flex-direction: column;*/
+  display: none;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--color-principal);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.sub-logo {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-acento);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Botón de Carrito del Header Estilo E-commerce */
+.btn-carrito-nav {
+  background-color: var(--color-principal);
+  color: var(--color-blanco);
+  padding: 0.65rem 1.25rem;
+  border-radius: 50px; /* Estilo píldora */
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transicion-fluida);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.btn-carrito-nav:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+  background-color: #1e293b;
+}
+
+/* Badge numérico interno */
+.badge-contador {
+  background-color: var(--color-acento);
+  color: var(--color-blanco);
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+  min-width: 22px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .texto-carrito {
+    display: none; /* En celulares colapsa el texto y deja el icono + número */
+  }
+  .logo {
+    font-size: 1.15rem;
+  }
+}
+/*
+@media (min-width: 768px) {
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+  }
+}
+*/
+
+.icono-carrito-svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--color-blanco); /* Se mantiene blanco para contrastar */
+    flex-shrink: 0;
+}

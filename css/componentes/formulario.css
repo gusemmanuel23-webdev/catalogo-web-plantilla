@@ -1,0 +1,39 @@
+.formulario-envio {
+    padding: 1.5rem;
+    border-top: 1px solid var(--color-borde);
+    background-color: var(--color-blanco);
+}
+
+.formulario-envio h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--color-secundario);
+}
+
+.grupo-input {
+    margin-bottom: 0.75rem;
+}
+
+.grupo-input label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    color: var(--color-secundario);
+}
+
+.grupo-input input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde-sm);
+    font-size: 0.95rem;
+    color: var(--color-principal);
+    transition: var(--transicion-rapida);
+}
+
+.grupo-input input:focus {
+    border-color: var(--color-principal);
+    box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.05);
+}

@@ -1,0 +1,69 @@
+/* Botón de Añadir al Carrito */
+.btn-agregar {
+    background-color: var(--color-fondo);
+    color: var(--color-principal);
+    border: 1px solid var(--color-principal);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radio-borde-sm);
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: var(--transicion-fluida);
+}
+
+.btn-agregar:hover {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    transform: scale(1.02);
+}
+
+.btn-agregar:active {
+    transform: scale(0.98); /* Feedback físico al clickear */
+}
+
+/* Cruz para cerrar el Carrito */
+.btn-cerrar {
+    font-size: 2rem;
+    color: var(--color-secundario);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--color-fondo);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transicion-fluida);
+}
+
+.btn-cerrar:hover {
+    background-color: #ffe4e6;
+    color: var(--color-peligro);
+}
+
+/* El botón definitivo de Checkout por WhatsApp */
+.btn-finalizar {
+    width: 100%;
+    background-color: var(--color-acento);
+    color: var(--color-blanco);
+    padding: 1rem 1.5rem;
+    border-radius: var(--radio-borde-sm);
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 10px 25px -5px rgba(5, 150, 105, 0.3);
+    transition: var(--transicion-fluida);
+}
+
+.btn-finalizar:hover {
+    background-color: var(--color-acento-hover);
+    box-shadow: 0 15px 30px -5px rgba(5, 150, 105, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-finalizar:active {
+    transform: translateY(0);
+}
+
+/* Feedback físico al presionar */
+.btn-agregar:active, .btn-finalizar:active {
+    transform: scale(0.96);
+}

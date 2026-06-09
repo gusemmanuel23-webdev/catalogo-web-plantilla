@@ -1,0 +1,24 @@
+:root {
+  /* Paleta Carnicería Boutique */
+  --color-principal: #2d3436; /* Gris carbón para elegancia */
+  --color-secundario: #636e72; /* Gris suave para descripciones */
+  --color-fondo: #fffafa; /* Blanco con un toque rosado muy sutil */
+  --color-blanco: #ffffff;
+  --color-acento: #e71d81; /* El Rosa distintivo de Tito Mama */
+  --color-acento-hover: #c2186d; /* Rosa más oscuro para interacción */
+  --color-peligro: #d63031;
+  --color-borde: #f0f0f0; /* Gris muy claro */
+
+  /* Glassmorphism y Sombras */
+  --glass-fondo: rgba(255, 255, 255, 0.85);
+  --glass-blur: blur(12px);
+  --sombra-suave: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --sombra-tarjeta: 0 20px 25px -5px rgba(69, 26, 3, 0.08);
+  --sombra-sidebar: -10px 0 30px rgba(0, 0, 0, 0.05);
+
+  /* Tipografía y Bordes */
+  --fuente-principal: "Roboto", sans-serif;
+  --radio-borde: 16px;
+  --radio-borde-sm: 8px;
+  --transicion-fluida: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

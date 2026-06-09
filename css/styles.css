@@ -1,0 +1,15 @@
+/* --- Capa Base y Configuraciones --- */
+@import './base/variables.css';
+@import './base/reset.css';
+
+/* --- Capa de Layout (Estructura) --- */
+@import './layout/catalogo-grid.css';
+@import './layout/carrito-sidebar.css';
+@import './layout/footer.css';
+
+/* --- Capa de Componentes (Micro-diseños) --- */
+@import './componentes/header.css';
+@import './componentes/tarjetas.css';
+@import './componentes/botones.css';
+@import './componentes/formulario.css';
+@import './componentes/boton-flotante.css';
